@@ -1,8 +1,10 @@
 # 北茨城市タイピング探検
 
+> このゲームは https://heino-naka.github.io/ibaraki-typing-map/kitaibaraki/ に移りました。ゲームの正本は、リポジトリ `ibaraki-typing-map` の `kitaibaraki/` にあります。ここには、旧URLからの転送ページだけを残しています。
+
 北茨城市の言葉（地名・学校・名所・自然・あんこう・おまつりなど）をローマ字で打ちながら、「ふるさとカード」を集めるタイピングゲームです。画面の中で終わらず、実際の町へ出かけたくなることをねらっています。
 
-- 遊ぶ：https://heino-naka.github.io/kitaibaraki-typing/
+- 遊ぶ：https://heino-naka.github.io/ibaraki-typing-map/kitaibaraki/
 - 対象：北茨城市のこども（学校の Chromebook・パソコンのキーボードで遊びます）
 - 登録・ログイン：不要。得点・あんこう・カードは、使っているパソコンのブラウザの中だけに保存され、外部には送信されません。
 - 「いばらきタイピング探検MAP」：https://heino-naka.github.io/ibaraki-typing-map/
